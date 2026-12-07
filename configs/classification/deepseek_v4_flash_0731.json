@@ -1,0 +1,25 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "model_revision": "7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+  "chat_template_kwargs": {
+    "thinking": false
+  },
+  "workers": 8,
+  "prefix_caching": "on",
+  "context_preflight": true,
+  "server": {
+    "tensor_parallel_size": 2,
+    "max_model_len": 16384,
+    "extra_args": [
+      "--moe-backend",
+      "marlin",
+      "--tokenizer-mode",
+      "deepseek_v4",
+      "--reasoning-parser",
+      "deepseek_v4",
+      "--kv-cache-dtype",
+      "fp8"
+    ],
+    "cuda_compat_path": "/usr/local/cuda-13.0/compat"
+  }
+}

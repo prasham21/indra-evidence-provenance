@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "workers": 16,
+  "prefix_caching": "off",
+  "context_preflight": true,
+  "server": {
+    "tensor_parallel_size": 1,
+    "max_model_len": 16384,
+    "extra_args": [
+      "--reasoning-parser",
+      "qwen3",
+      "--language-model-only"
+    ]
+  }
+}

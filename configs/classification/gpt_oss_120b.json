@@ -1,0 +1,12 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "model_revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "reasoning_effort": "low",
+  "workers": 8,
+  "prefix_caching": "on",
+  "context_preflight": true,
+  "server": {
+    "tensor_parallel_size": 1,
+    "max_model_len": 16384
+  }
+}
