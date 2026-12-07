@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indra-evidence-provenance"
+version = "0.1.0"
+description = "Classify the provenance of INDRA evidence with language models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+corpus = ["indra", "ijson", "numpy"]
+
+[project.scripts]
+indra-provenance = "indra_evidence_provenance.cli:main"
+indra-provenance-serve = "indra_evidence_provenance.deployment:main"
+indra-provenance-build = "indra_evidence_provenance.serving:main"
+
+[tool.setuptools.package-data]
+indra_evidence_provenance = ["resources/*.txt"]
