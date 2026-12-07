@@ -1,0 +1,135 @@
+{
+  "system_prompt_sha256": "451b5a090c58cf4e0575d0e99d5512273577771e0290fa4adb497274404d2d1f",
+  "schema_sha256": "5e3a6d4e55bd5b3a0916e4e6b0fe3a2aa3f7165e5e6fb22cb4550f955cc027b9",
+  "statement_english": "PTEN regulates AKT.",
+  "config": {
+    "model": "fixture",
+    "max_tokens": 4096,
+    "reasoning_effort": "low"
+  },
+  "evidences": [
+    {
+      "evidence_text": "We found PTEN knockdown changed AKT [12].",
+      "pmid": "1",
+      "paper_title": "Title",
+      "abstract": "Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context "
+    },
+    {
+      "evidence_text": "We previously showed PTEN regulates AKT.",
+      "pmid": "1",
+      "paper_title": "Title",
+      "abstract": "Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context Context "
+    },
+    {
+      "evidence_text": "PTEN is a regulator.",
+      "pmid": "2",
+      "paper_title": "Title without abstract"
+    },
+    {
+      "evidence_text": "AKT decreased (Fig. 2)."
+    },
+    {
+      "evidence_text": "PTEN regulates \u03b2-catenin (Smith et al., 2020).",
+      "pmid": "3",
+      "abstract": "Short context."
+    }
+  ],
+  "cases": [
+    {
+      "evidences": [
+        0
+      ],
+      "batch": false,
+      "payload_sha256": "29cc17c6ba11aded6ab2ddd296f9ed40e48f64de67002d7e91554c7cdd977f0b"
+    },
+    {
+      "evidences": [
+        0
+      ],
+      "batch": true,
+      "payload_sha256": "919ca05949d4c14cb6d6dfa214d077829ac578054d50cc7da94dc062af35c4e8"
+    },
+    {
+      "evidences": [
+        1
+      ],
+      "batch": false,
+      "payload_sha256": "ce601b18d1d6bd03fbb87000e10e0ee212ffa30854d80ce9e6f47034de1862fa"
+    },
+    {
+      "evidences": [
+        1
+      ],
+      "batch": true,
+      "payload_sha256": "b9f20c011510c2414cc80e12c85bf023cf68ff5c15fabe7f5d337da5568161e7"
+    },
+    {
+      "evidences": [
+        2
+      ],
+      "batch": false,
+      "payload_sha256": "7dab9730eef59e47792f5bd920008381a08a2bde17a055e95f2ec0621cfb51c3"
+    },
+    {
+      "evidences": [
+        2
+      ],
+      "batch": true,
+      "payload_sha256": "ca984a5d117f195cf4143507e54f7904dbda08bc1903c888a3bb4a5a0d12a8ba"
+    },
+    {
+      "evidences": [
+        3
+      ],
+      "batch": false,
+      "payload_sha256": "a0223099bd5c56795c53f5a9df8eab6c8fd6680137facf4edfa6835b5c94f218"
+    },
+    {
+      "evidences": [
+        3
+      ],
+      "batch": true,
+      "payload_sha256": "ee5a98ebab5f58102e7eac8f5e415f590240703a633cac77d64197afea7686e7"
+    },
+    {
+      "evidences": [
+        4
+      ],
+      "batch": false,
+      "payload_sha256": "3e18bfb496497aad23c2836a22d6b15c79b2c55d58e5f74897a4f353e0fbb71d"
+    },
+    {
+      "evidences": [
+        4
+      ],
+      "batch": true,
+      "payload_sha256": "d4cf64e7db37fa231e4626e4f88dce3ffcc4e83fb89bfb2a22d53c0daa479f36"
+    },
+    {
+      "evidences": [
+        0,
+        1
+      ],
+      "batch": true,
+      "payload_sha256": "5087dc0a4da356824e1257bd8b8a688998368e68f68117a505264bf83970bcc6"
+    },
+    {
+      "evidences": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "batch": true,
+      "payload_sha256": "07afe693a12a9b7d490fc200764d7cae92f6111e86a086cff0caa0fdadf07ccb"
+    },
+    {
+      "evidences": [
+        0,
+        4
+      ],
+      "batch": true,
+      "payload_sha256": "954681f7fbed9cf3c5856b7b92fff2a2c6c1bab3bac09a6a554bb031fbaf881c"
+    }
+  ]
+}
